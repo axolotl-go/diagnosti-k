@@ -1,0 +1,81 @@
+@import "tailwindcss";
+
+@theme {
+  /* Colors */
+  --color-on-primary-container: #ffffff;
+  --color-background: #f7f9fb;
+  --color-on-surface-variant: #3e494a;
+  --color-surface-container-high: #e6e8ea;
+  --color-outline-variant: #bdc9ca;
+  --color-tertiary: #006a5e;
+  --color-primary: #00677c;
+  --color-on-secondary-fixed: #111d23;
+  --color-secondary-fixed-dim: #bbc8d0;
+  --color-primary-fixed-dim: #4cd6fb;
+  --color-on-secondary: #ffffff;
+  --color-inverse-surface: #2d3133;
+  --color-tertiary-fixed-dim: #7ad7c6;
+  --color-tertiary-container: #1d8576;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #f2f4f6;
+  --color-on-background: #191c1e;
+  --color-error: #ba1a1a;
+  --color-on-secondary-fixed-variant: #3c494f;
+  --color-surface-variant: #e0e3e5;
+  --color-on-tertiary: #ffffff;
+  --color-surface-dim: #d8dadc;
+  --color-inverse-on-surface: #eff1f3;
+  --color-surface-container-highest: #e0e3e5;
+  --color-on-surface: #191c1e;
+  --color-secondary-container: #d7e4ec;
+  --color-on-tertiary-fixed: #00201b;
+  --color-on-error-container: #93000a;
+  --color-on-primary: #ffffff;
+  --color-error-container: #ffdad6;
+  --color-primary-fixed: #b3ebff;
+  --color-outline: #6e797b;
+  --color-surface-tint: #00677d;
+  --color-inverse-primary: #4cd6fb;
+  --color-on-tertiary-fixed-variant: #005047;
+  --color-secondary: #546067;
+  --color-on-error: #ffffff;
+  --color-surface-container: #eceef0;
+  --color-on-primary-fixed: #001f27;
+  --color-on-tertiary-container: #ffffff;
+  --color-secondary-fixed: #d7e4ec;
+  --color-on-secondary-container: #5a666d;
+  --color-on-primary-fixed-variant: #004e5f;
+  --color-tertiary-fixed: #97f3e2;
+  --color-primary-container: #00819c;
+  --color-surface-bright: #f7f9fb;
+  --color-surface: #f7f9fb;
+
+  /* Fonts */
+  --font-headline: Manrope, sans-serif;
+  --font-body: Inter, sans-serif;
+  --font-label: Inter, sans-serif;
+
+  /* Radius */
+  --radius: 0.125rem;
+  --radius-lg: 0.25rem;
+  --radius-xl: 0.5rem;
+  --radius-full: 0.75rem;
+}
+
+.material-symbols-outlined {
+  font-variation-settings:
+    "FILL" 0,
+    "wght" 400,
+    "GRAD" 0,
+    "opsz" 24;
+}
+.surgical-white {
+  background-color: #f7f9fb;
+}
+.glass-nav {
+  backdrop-filter: blur(20px);
+  -webkit-backdrop-filter: blur(20px);
+}
+.tech-gradient {
+  background: linear-gradient(135deg, #00677c 0%, #00819c 100%);
+}

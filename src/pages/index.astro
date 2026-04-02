@@ -1,11 +1,25 @@
 ---
-import Welcome from '../components/Welcome.astro';
-import Layout from '../layouts/Layout.astro';
-
-// Welcome to Astro! Wondering what to do next? Check out the Astro documentation at https://docs.astro.build
-// Don't want to use any of this? Delete everything in this file, the `assets`, `components`, and `layouts` directories, and start fresh.
+import Hero from "../components/Hero.astro";
+import Navbar from "../components/Navbar";
+import Process from "../components/Process";
+import QuickAccess from "../components/QuickAccess";
+import Services from "../components/Services";
+import Technology from "../components/Technology.astro";
+import Layout from "../layouts/Layout.astro";
+import CTA from "../components/CTA.astro";
+import "../styles/global.css";
+import Footer from "../components/Footer.astro";
 ---
 
 <Layout>
-	<Welcome />
+  <Navbar client:load />
+  <div>
+    <Hero />
+    <QuickAccess />
+    <Services />
+    <Process />
+    <Technology />
+    <CTA />
+  </div>
+  <Footer />
 </Layout>

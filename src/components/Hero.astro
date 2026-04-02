@@ -1,0 +1,104 @@
+---
+import { Download, Search } from "@lucide/astro";
+---
+
+<section class="relative pt-24 pb-32 px-8 overflow-hidden">
+  <div
+    class="max-w-screen-2xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-16 items-center"
+  >
+    <div class="lg:col-span-7 z-10">
+      <span
+        class="text-label text-primary font-bold tracking-widest uppercase text-xs mb-4 block"
+        >Laboratorio de Referencia Digital</span
+      >
+      <h1
+        class="font-headline text-5xl lg:text-7xl font-bold text-on-surface tracking-tight mb-6 leading-tight"
+      >
+        Precisión Clínica.<br /><span class="text-primary-container"
+          >Rapidez Operativa.</span
+        >
+      </h1>
+      <p
+        class="text-lg text-on-surface-variant max-w-xl mb-10 leading-relaxed font-body"
+      >
+        Resultados en 24 horas. Certificación ISO 9001. Imagenología de última
+        generación con integración digital completa en Puerto Vallarta.
+      </p>
+      <div
+        class="bg-surface-container-lowest p-2 rounded-xl shadow-lg flex flex-col md:flex-row gap-2 max-w-2xl mb-6"
+      >
+        <div
+          class="grow flex items-center px-4 py-2 bg-surface-container-low rounded-lg"
+        >
+          <span class="material-symbols-outlined text-outline mr-3">
+            <Search />
+          </span>
+          <input
+            class="bg-transparent border-none outline-none focus:outline-none focus:ring-0 w-full text-sm font-body"
+            placeholder="Buscar estudio (ej. Hemoglobina, Resonancia Magnética...)"
+            type="text"
+          />
+        </div>
+        <a
+          class="bg-cyan-600 hover:bg-cyan-700 text-white px-8 py-4 rounded-lg font-bold text-sm tracking-wide flex items-center justify-center gap-2"
+          href="https://online.fliphtml5.com/baxvd/REVISTA-DGK_ENERO_2026/"
+          target="_blank"
+          rel="noreferrer"
+        >
+          <span class="material-symbols-outlined text-sm">
+            <Download />
+          </span>
+          Descargar Catálogo de Precios PDF
+        </a>
+      </div>
+      <div
+        class="flex items-center gap-4 text-label text-xs font-semibold tracking-wider text-outline uppercase"
+      >
+        <span>COFEPRIS No. 22-A-001</span>
+        <span class="w-1 h-1 bg-outline-variant rounded-full"></span>
+        <span>Lab de Referencia Certificado</span>
+      </div>
+    </div>
+    <div class="lg:col-span-5 relative">
+      <div
+        class="aspect-square bg-surface-container-highest rounded-3xl overflow-hidden relative"
+      >
+        <img
+          alt="Modern laboratory diagnostic equipment"
+          class="w-full h-full object-cover mix-blend-overlay opacity-80"
+          data-alt="Close-up of high-precision laboratory diagnostic equipment with glowing blue lights in a sterile clinical environment"
+          src="https://lh3.googleusercontent.com/aida-public/AB6AXuAV5270Ix5Wi9Jz7KFpY2k_grUwMkZdR_-fWXnDph-6E0HTIVTsPDhsNg2cICfMmL4v54rDhydUdXpAKX6tEiGr_S_hR4cwLw_TE7ZxZOmgAj08nemsAlhVYAK82ac8GH7VOEDyNXXGV4E8mtRWgcoWhD4zi1sTVf1BqqgNz4_9HDlj1wwWXzFxnJ0LC_r6r3U20N56L7xiXYAX-le1MPn8MNFpWdeqNASqURJUnRAQLtoC1Qw7d1P0J6Y2mhEoguvDh_aJ_PA_bPE"
+        />
+        <div
+          class="absolute inset-0 bg-gradient-to-tr from-primary/20 to-transparent"
+        >
+        </div>
+      </div>
+      <!-- Data Overlay Card -->
+      <div
+        class="absolute -bottom-8 -left-8 bg-surface-container-lowest p-6 rounded-xl shadow-2xl border border-outline-variant/10 max-w-60"
+      >
+        <div class="flex items-center gap-3 mb-4">
+          <div class="w-2 h-2 bg-tertiary rounded-full animate-pulse"></div>
+          <span
+            class="text-[10px] font-bold uppercase tracking-tighter text-outline"
+            >Real-Time Processing</span
+          >
+        </div>
+        <div class="space-y-3">
+          <div
+            class="h-1 bg-surface-container-high rounded-full w-full overflow-hidden"
+          >
+            <div class="bg-primary h-full w-[85%]"></div>
+          </div>
+          <div
+            class="flex justify-between text-[10px] font-mono text-primary font-bold"
+          >
+            <span>THRU-PUT</span>
+            <span>850 S/HR</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

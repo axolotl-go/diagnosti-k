@@ -1,0 +1,85 @@
+---
+import { Calendar } from "@lucide/astro";
+---
+
+<section class="py-16 sm:py-24 px-4 sm:px-6 lg:px-8">
+  <div class="max-w-screen-2xl mx-auto">
+    <div
+      class="relative overflow-hidden rounded-2xl sm:rounded-3xl tech-gradient text-white"
+    >
+      <div
+        class="relative z-10 flex flex-col lg:flex-row gap-10 lg:gap-16 p-6 sm:p-10 lg:p-16"
+      >
+        <!-- LEFT -->
+        <div class="flex-1">
+          <h2
+            class="font-headline text-3xl sm:text-4xl lg:text-5xl font-bold tracking-tight mb-4 sm:mb-6"
+          >
+            Optimiza tu Diagnóstico hoy.
+          </h2>
+
+          <p class="text-base sm:text-lg opacity-90 max-w-xl mb-6 sm:mb-10">
+            Atención bilingüe para pacientes internacionales. Verificación
+            directa con seguros de EUA y Canadá.
+          </p>
+
+          <div class="flex flex-col sm:flex-row gap-3 sm:gap-4">
+            <button
+              class="w-full sm:w-auto justify-center bg-white text-primary px-6 py-3 sm:px-8 sm:py-4 rounded-lg font-semibold text-sm flex items-center gap-2 hover:bg-slate-100 transition"
+            >
+              <span class="material-symbols-outlined">
+                <Calendar />
+              </span>
+              AGENDAR POR WHATSAPP
+            </button>
+
+            <button
+              class="w-full sm:w-auto justify-center bg-transparent border border-white/40 px-6 py-3 sm:px-8 sm:py-4 rounded-lg font-semibold text-sm flex items-center gap-2 hover:bg-white/10 transition"
+            >
+              INFO PARA TURISMO MÉDICO
+            </button>
+          </div>
+        </div>
+
+        <!-- RIGHT -->
+        <div class="w-full lg:max-w-sm">
+          <div
+            class="bg-white/10 backdrop-blur-md p-6 sm:p-8 rounded-xl sm:rounded-2xl border border-white/20"
+          >
+            <p
+              class="text-xs font-bold tracking-widest uppercase mb-4 sm:mb-6 opacity-60"
+            >
+              Horario de Operación
+            </p>
+
+            <div class="space-y-3 text-sm font-mono">
+              <div class="flex justify-between border-b border-white/10 pb-2">
+                <span>LUN - VIE</span>
+                <span>07:00 - 20:00</span>
+              </div>
+
+              <div class="flex justify-between border-b border-white/10 pb-2">
+                <span>SÁBADO</span>
+                <span>08:00 - 14:00</span>
+              </div>
+
+              <div class="flex justify-between">
+                <span class="text-tertiary-fixed">EMERGENCIAS</span>
+                <span class="text-tertiary-fixed">24/7</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- BACKGROUND IMAGE -->
+      <div class="absolute inset-0 opacity-10 pointer-events-none">
+        <img
+          src="https://lh3.googleusercontent.com/aida-public/AB6AXuD0yT2QDN_Y4KYeXxDqCFAFIMExvsI-vYp3e6GKrpaHQwAoIBkYvlzR8nfvVSSzgd6fapcIos-GQMkVLiVqDbe9bJ9w0d00gtP3v15ywwtE2zh31dmHx_LaUNSv5Ff-2An25q9M2ZNJu6JrPBMGH7qXPAzcp-8mNFzrqglqNANSwMfgDmJ2VEetLMvVQo3a77xRULpKNSAXnGB3U_kxUPXctPHkJzGWxdMYPOfynNsCHyf7RTSKAZVJIbi4f2J8o5sAeve9eV6YILQ"
+          alt=""
+          class="w-full h-full object-cover"
+        />
+      </div>
+    </div>
+  </div>
+</section>
